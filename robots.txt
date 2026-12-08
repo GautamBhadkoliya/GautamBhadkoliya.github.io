@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://gautambhadkoliya.github.io/sitemap.xml
