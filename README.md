@@ -25,3 +25,7 @@ A static, responsive GitHub Pages portfolio built using HTML, CSS and JavaScript
 - Play Store links are from the existing CV. The Aligned listing could not be independently verified during preparation and should be checked before promoting the website.
 - Only include proprietary app screenshots or other copyrighted artwork if you have approval to reuse them publicly.
 - To update the résumé, replace the PDF in `assets/` without changing its filename.
+
+
+## Professional editorial redesign
+The site uses typographic case-study visuals instead of invented app screenshots or AI-style code illustrations. Replace these with authorized actual screenshots when available. Upload the contents of this folder to the repository root.
